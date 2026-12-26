@@ -3,36 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work · Venkata Sai Varshith Sandaka</title>
-<meta name="description" content="The professional side of Venkata Sai Varshith Sandaka: automation, AI and systems.">
-<meta property="og:title" content="Work · Venkata Sai Varshith Sandaka">
-<meta property="og:description" content="Automation, AI and systems.">
+<title>Venkata Sai Varshith Sandaka, software developer</title>
+<meta name="description" content="The professional side of Venkata Sai Varshith Sandaka: automation, AI and systems. Experience, projects, education and contact on one page.">
+<meta property="og:title" content="Venkata Sai Varshith Sandaka, software developer">
+<meta property="og:description" content="Automation, AI and systems. Experience, projects, education and contact on one page.">
 <meta property="og:url" content="https://work.saiv.me/">
+<meta name="theme-color" content="#e3e7e1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2316261f'/%3E%3Cpath d='M14 14h10l9 27 9-27h8L36 52h-7z' fill='%23e6e9e4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Newsreader:opsz,wght@6..72,400..500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Newsreader:opsz,wght@6..72,400..600&display=swap" rel="stylesheet">
 <style>
-:root { --wall: #e3e7e1; --ink: #16261f; --soft: #4a5a52; --line: #16261f33; }
+:root { --wall: #e3e7e1; --ink: #16261f; --soft: #46564e; --line: #16261f2e; --wine: #701c2c; --pad: clamp(1.4rem, 5vw, 4.5rem); --bod: "Bodoni Moda", Didot, serif; }
 * { box-sizing: border-box; margin: 0; }
-body { min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between; gap: 3rem; padding: clamp(1.4rem, 5vw, 4.5rem); background: var(--wall); color: var(--ink); font: 400 1.15rem/1.55 Newsreader, Georgia, serif; }
-a { color: inherit; }
-a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
-.room { color: var(--soft); }
-h1 { font: 400 clamp(2.9rem, 10.5vw, 9rem)/.95 "Bodoni Moda", Didot, serif; letter-spacing: -.02em; text-wrap: balance; }
-h1 em { font-weight: 400; }
-.label { margin-top: 2rem; max-width: 34ch; }
-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); border-top: 1px solid var(--ink); }
-nav a { padding: 1rem 0; border-bottom: 1px solid var(--line); font: 500 1.35rem "Bodoni Moda", Didot, serif; text-decoration: none; }
-nav a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+html { scroll-behavior: smooth; }
+body { background: var(--wall); color: var(--ink); font: 400 1.125rem/1.55 Newsreader, Georgia, serif; overflow-x: clip; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--wine); outline-offset: 3px; }
+ul, ol { list-style: none; padding: 0; }
+h1, h2, h3 { font-family: var(--bod); font-weight: 500; text-wrap: balance; }
+
+/* the first screen: the page work.saiv.me opened with */
+.first { min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between; gap: 3rem; padding: var(--pad); font-size: 1.15rem; }
+.first .room { color: #4a5a52; }
+h1 { font: 400 clamp(2.9rem, 10.5vw, 9rem)/.95 var(--bod); letter-spacing: -.02em; }
+.first .label { margin-top: 2rem; max-width: 34ch; }
+.first nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); border-top: 1px solid var(--ink); }
+.first nav a { padding: 1rem 0; border-bottom: 1px solid #16261f33; font: 500 1.35rem var(--bod); text-decoration: none; }
+.first nav a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.paper { display: none; }
+.reach { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; }
+.reach a { padding: .55rem 0; }
+
+/* the timeline: --a and --b are months since January 2023, --now is today. Bars that are still going run off the page. */
+.time { --row: 3.5rem; margin: clamp(3rem, 6vw, 5.5rem) var(--pad) 0; }
+.time .lead { font: 500 clamp(2rem, 5vw, 4.6rem)/1.06 var(--bod); letter-spacing: -.018em; max-width: 21ch; margin-bottom: clamp(2.5rem, 6vw, 5rem); text-wrap: balance; }
+.time h2 { font: inherit; color: var(--soft); max-width: 60ch; margin-bottom: 1.6rem; }
+.time h2 i { font-style: normal; box-shadow: inset 0 -.18em var(--wine); }
+.time h2 i + i { box-shadow: inset 0 -.18em var(--ink); }
+.chart { position: relative; padding-top: 2.2rem; }
+.years li { position: absolute; top: 0; bottom: 0; left: calc(var(--a) / var(--now) * 100%); border-left: 1px solid var(--line); padding-left: .5rem; color: var(--soft); font-size: 1rem; }
+.bars li { height: var(--row); padding: .22rem 0; }
+.bars a { position: relative; display: flex; align-items: center; gap: .9rem; height: 100%; margin-left: calc(var(--a) / var(--now) * 100%); width: calc((var(--b) - var(--a)) / var(--now) * 100%); background: var(--wine); color: #fff; text-decoration: none; padding: 0 1rem; white-space: nowrap; }
+.bars .study { background: var(--ink); }
+.bars .on { width: auto; margin-right: calc(-1 * var(--pad)); }
+.bars b { font: 500 1.3rem var(--bod); }
+.bars .short { padding: 0; } .bars .short span { position: absolute; left: calc(100% + .7rem); color: var(--ink); display: flex; align-items: baseline; gap: .9rem; }
+.bars a:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+
+@media screen and (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { /* scrolling draws each bar from its start date */
+  .bars a { animation: draw linear both; animation-timeline: view(); animation-range: entry 20% cover 38%; } @keyframes draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 -100vw 0 0); } }
+} }
+
+main { padding: 0 var(--pad); }
+section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr); gap: 1.4rem 3rem; margin-top: clamp(4rem, 8vw, 7rem); scroll-margin-top: 1.5rem; }
+section > h2 { font-size: clamp(2rem, 3.4vw, 3.1rem); line-height: 1.02; letter-spacing: -.012em; }
+.list > li { padding: 1.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+.list > li:first-child { padding-top: .35rem; border: 0; }
+.list > li:target h3 { color: var(--wine); }
+h3 { font-size: 1.6rem; line-height: 1.15; }
+.when { color: var(--soft); margin-top: .15rem; }
+.did { margin-top: .7rem; max-width: 68ch; } .did li { padding-left: 1.2rem; position: relative; } .did li + li { margin-top: .4rem; } .did li::before { content: ""; position: absolute; left: 0; top: .72em; width: .5rem; height: 2px; background: var(--wine); }
+.what { margin-top: .35rem; max-width: 62ch; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 0 3rem; }
+dl > div { display: grid; grid-template-columns: minmax(7rem, 11rem) 1fr; gap: 1rem; padding: .7rem 0; border-top: 1px solid var(--line); } dl > div:first-child { border: 0; padding-top: .35rem; }
+dt { color: var(--soft); } dd { max-width: 58ch; } dd b { font-weight: 600; }
+footer { margin-top: clamp(4rem, 8vw, 7rem); padding: var(--pad); background: var(--wine); color: #fff; }
+footer p:first-child { font: 500 clamp(1.8rem, 4.6vw, 4.2rem)/1.05 var(--bod); letter-spacing: -.015em; overflow-wrap: anywhere; }
+footer .reach { margin-top: 1.4rem; } footer a:focus-visible { outline-color: #fff; }
+
+@media screen and (max-width: 50rem) { section { grid-template-columns: minmax(0, 1fr); } .bars small { display: none; } .bars b { font-size: 1.08rem; } .bars a { padding: 0 .6rem; } .time { --row: 3.2rem; } dl > div { grid-template-columns: 1fr; gap: 0; } }
+.bars small { font-size: 1rem; opacity: .86; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  @page { size: A4; margin: 13mm; }
+  :root { --wall: #fff; --pad: 0rem; } * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } html { font-size: 7.5pt; }
+  h1 { font-size: 34pt; } .time { --row: 2.3rem; margin-top: 1.4rem; } section { margin-top: 1.7rem; grid-template-columns: 1fr 4.2fr; gap: 1rem; } section > h2 { font-size: 1.6rem; } .list > li { padding: .7rem 0; break-inside: avoid; } h3 { font-size: 1.3rem; } dl > div { padding: .3rem 0; } footer, .first nav, .first .room, .first .label { display: none; } .first { min-height: 0; display: block; padding: 0; } .paper { display: block; margin-top: .8rem; } .time .lead { font: inherit; letter-spacing: 0; max-width: none; margin-bottom: 1rem; }
+  #projects .list, #study .list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; } #projects .list > li:nth-child(2), #study .list > li:nth-child(2) { padding-top: .35rem; border: 0; } .bars b { font-size: 1.1rem; } .bars small { font-size: .95rem; }
+}
 </style>
 </head>
 <body>
+<header class="first">
 <p class="room">work.saiv.me</p>
-<main>
+<div>
   <h1>Venkata Sai <em>Varshith</em> Sandaka</h1>
-  <p class="label">Automation, AI and systems. The full work site is being built here. Until it opens, everything is on saiv.me.</p>
-</main>
+  <p class="label">Automation, AI and systems. Scroll down for the jobs, the projects and the rest.</p>
+  <p class="paper">sandakavarshith@gmail.com, github.com/Varshith07827, linkedin.com/in/saivarshith-, work.saiv.me</p>
+</div>
 <nav aria-label="Links">
   <a href="https://www.saiv.me/">Portfolio</a>
   <a href="https://drive.google.com/file/d/12XXEUHmF86p5vwqjvePRaoYX8mjiwU5k/view?usp=sharing">Résumé</a>
@@ -40,5 +99,122 @@ nav a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-u
   <a href="https://www.linkedin.com/in/saivarshith-">LinkedIn</a>
   <a href="mailto:sandakavarshith@gmail.com">Email</a>
 </nav>
+</header>
+
+<div class="time">
+  <p class="lead">I build software that drives other software: desktop apps, browsers, and the slow manual work in between.</p>
+  <h2>Four years of <i>work</i> and <i>study</i>. Whatever runs off the right edge is still going.</h2>
+  <div class="chart" style="--now: 48">
+    <ul class="years" aria-hidden="true"><li style="--a: 0">2023</li><li style="--a: 12">2024</li><li style="--a: 24">2025</li><li style="--a: 36">2026</li></ul>
+    <ol class="bars">
+      <li><a class="on" href="#freelance" style="--a: 0"><b>Freelance</b><small>since January 2023</small></a></li>
+      <li><a class="short" href="#languify" style="--a: 6; --b: 11"><span><b>LanguifyAI</b><small>July to November 2023</small></span></a></li>
+      <li><a class="on study" href="#study" style="--a: 8"><b>B.Tech, GVP</b><small>since September 2023</small></a></li>
+      <li><a class="on study" href="#study" style="--a: 24"><b>B.Sc, IIT Madras</b><small>since January 2025</small></a></li>
+      <li><a class="on" href="#novus" style="--a: 25"><b>Novus Club</b><small>since February 2025</small></a></li>
+      <li><a class="on" href="#brainymed" style="--a: 33"><b>BrainyMed</b><small>since October 2025</small></a></li>
+    </ol>
+  </div>
+</div>
+
+<main>
+<section id="experience">
+  <h2>Experience</h2>
+  <ol class="list">
+    <li id="brainymed"><h3>BrainyMed</h3><p class="when">Software intern, remote for a company in Texas. October 2025 to now.</p>
+      <ul class="did">
+        <li>Built a desktop automation system that reads the screen with OCR, asks a local or cloud LLM what to do, and keeps working offline until it can sync.</li>
+        <li>Built a browser tool that records a workflow once and replays it on a schedule with new inputs.</li>
+        <li>Built the internal app that hands out each day’s work and tracks progress, which used to be done by hand.</li>
+      </ul></li>
+    <li id="novus"><h3>Novus Club</h3><p class="when">Co-founder and technical lead, GVP College. February 2025 to now.</p>
+      <ul class="did">
+        <li>Took the club from zero to 100+ members.</li>
+        <li>Ran 10+ college hackathons and one national hackathon with teams from the IITs.</li>
+        <li>Teach a weekly session on Python, ML and getting models into production.</li>
+        <li>Brought in Perplexity, through Comet, as a campus partner.</li>
+      </ul></li>
+    <li id="freelance"><h3>Freelance programmer</h3><p class="when">Remote. January 2023 to now.</p>
+      <ul class="did"><li>Web apps, automations and API integrations for clients, mostly in Python, Flask and SQL, and I stick around to maintain them.</li></ul></li>
+    <li id="languify"><h3>LanguifyAI</h3><p class="when">Student intern, Amaravati. July to November 2023.</p>
+      <ul class="did"><li>My first internship. Learned how a remote team actually ships, and helped deliver two weeks ahead of schedule.</li></ul></li>
+  </ol>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <ul class="list">
+    <li><h3><a href="https://github.com/Varshith07827/Winsparkpro">WinSpark</a></h3><p class="what">Desktop automation for Windows. The original ran any app, reading the screen with OCR and working with local and cloud LLMs. I then rebuilt it for WhatsApp Desktop alone, where it needs neither. It saves before every step it can’t undo, so it knows where it was after a crash.</p><p class="when">Python, Windows UI Automation, OCR, LLMs, MongoDB</p></li>
+    <li><h3><a href="https://github.com/Varshith07827/SignalOps">SignalOps</a></h3><p class="what">Turns 40,000 messy, multilingual store-feedback records into one short action list per region each week. 97% of the messages it marks as needing action really do.</p><p class="when">Python, scikit-learn, FastAPI, Leaflet</p></li>
+    <li><h3>Mantis</h3><p class="what">Record a browser task once, then replay it on a schedule with new inputs and a paper trail for every run.</p><p class="when">Node.js, Express, Playwright, React</p></li>
+    <li><h3>DigiTwin</h3><p class="what">Central London rebuilt in a browser, so I could break its water pipes on purpose. One burst main leaves 183 buildings dry, and the timeline plays out the closed roads and the repair.</p><p class="when">React, TypeScript, Cesium, FastAPI, NetworkX</p></li>
+    <li><h3><a href="https://github.com/Varshith07827/ebpf">eBPF Insight</a></h3><p class="what">Kernel tracing that pins latency on the exact process causing it. The scheduler part works, the first of ten planned phases.</p><p class="when">C, libbpf, Go, Linux</p></li>
+    <li><h3><a href="https://github.com/Varshith07827/AI-PII-Detector">AI PII Detector</a></h3><p class="what">Finds and masks personal data in uploaded files, then scores the risk against GDPR, DPDP and HIPAA.</p><p class="when">Python, Flask, spaCy, SQLite</p></li>
+  </ul>
+</section>
+
+<section id="study">
+  <h2>Education</h2>
+  <ol class="list">
+    <li><h3>B.Tech, Computer Science and Engineering</h3><p>Gayatri Vidya Parishad College for Degree and PG Courses</p><p class="when">September 2023 to now. CGPA 8.2</p></li>
+    <li><h3>B.Sc, Data Science</h3><p>IIT Madras</p><p class="when">January 2025 to now. CGPA 7.5</p></li>
+    <li><h3>Class XII, PCM</h3><p>Sri Chaitanya Junior College</p><p class="when">2021 to 2023. 89.7%</p></li>
+    <li><h3>Class X, ICSE</h3><p>St. John’s Parish School</p><p class="when">2010 to 2021. 90.2%</p></li>
+  </ol>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <div><dt>Languages</dt><dd>Python, Java, JavaScript, C/C++, SQL</dd></div>
+    <div><dt>Web</dt><dd>Flask, React, Next.js, Node, Express, Bootstrap, SQLAlchemy, Jinja2</dd></div>
+    <div><dt>Automation</dt><dd>Playwright, Selenium, n8n, Windows UI Automation</dd></div>
+    <div><dt>AI and ML</dt><dd>TensorFlow, spaCy, LangChain, OpenCV, local and cloud LLMs</dd></div>
+    <div><dt>Data</dt><dd>MongoDB, PostgreSQL, MySQL, SQLite, pandas</dd></div>
+    <div><dt>Every day</dt><dd>Git, Docker, Linux, Postman</dd></div>
+  </dl>
+</section>
+
+<section id="wins">
+  <h2>Contests and awards</h2>
+  <dl>
+    <div><dt>Hackathons</dt><dd><b>10+</b> won, and 3 ideathons</dd></div>
+    <div><dt><a href="https://leetcode.com/u/Vince7827/">LeetCode</a></dt><dd><b data-s="leetcode.contestRating">1922</b> rating, Knight badge, <span data-s="leetcode.totalSolved">578</span> problems solved</dd></div>
+    <div><dt><a href="https://www.codechef.com/users/vince7827">CodeChef</a></dt><dd><b data-s="codechef.currentRating">2017</b> rating, <span data-s="codechef.stars">5</span> stars, peak <span data-s="codechef.highestRating">2192</span></dd></div>
+    <div><dt>Codolio</dt><dd>Ranked <b>29th</b> in the world</dd></div>
+    <div><dt>Also</dt><dd>5 stars on HackerRank, NPTEL topper badge, Comet Student Ambassador</dd></div>
+  </dl>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <dl>
+    <div><dt>Microsoft</dt><dd>Azure AI Fundamentals</dd></div>
+    <div><dt>IBM</dt><dd>Certified Data Analyst, Analyzing Data with Python, Introduction to SQL, Python Basics for Data Science, Introduction to Cloud Computing, Developing Generative AI Applications with Python, Deploy a Serverless App on IBM Code Engine</dd></div>
+    <div><dt>Google, on edX</dt><dd>AI for Anyone</dd></div>
+    <div><dt>ArmEducationX</dt><dd>Introduction to Machine Learning</dd></div>
+    <div><dt>Raspberry Pi Foundation</dt><dd>Introduction to Machine Learning and AI, Programming 101: An Introduction to Python for Educators</dd></div>
+    <div><dt>CurtinX</dt><dd>Introduction to the Internet of Things</dd></div>
+    <div><dt>UC3Mx</dt><dd>Introduction to Java Programming: Fundamental Data Structures and Algorithms</dd></div>
+    <div><dt>NPTEL</dt><dd>The Joy of Computing using Python</dd></div>
+  </dl>
+</section>
+</main>
+
+<footer>
+  <p><a href="mailto:sandakavarshith@gmail.com">sandakavarshith@gmail.com</a></p>
+  <nav class="reach" aria-label="Elsewhere"><a href="https://www.saiv.me/">Portfolio at saiv.me</a><a href="https://home.saiv.me/">Home, the personal side</a></nav>
+</footer>
+
+<script>
+// Today's place on the timeline, and a line for each new year.
+const d = new Date(), now = (d.getFullYear() - 2023) * 12 + d.getMonth() + d.getDate() / 31;
+document.querySelector('.chart').style.setProperty('--now', now);
+for (let y = 2027; (y - 2023) * 12 < now - 2; y++) document.querySelector('.years').insertAdjacentHTML('beforeend', `<li style="--a: ${(y - 2023) * 12}">${y}</li>`);
+// Contest numbers from saiv.me's daily job; the ones in the page stay if it can't be reached. Solved counts only go up, and the job lags.
+fetch('https://raw.githubusercontent.com/Varshith07827/v-portfolio/main/assets/stats.json').then(r => r.json()).then(s => {
+  for (const e of document.querySelectorAll('[data-s]')) { const [site, k] = e.dataset.s.split('.'), n = s[site]?.[k]; if (Number.isFinite(n)) e.textContent = k === 'totalSolved' ? Math.max(n, +e.textContent) : n; }
+}).catch(() => {});
+</script>
 </body>
 </html>
